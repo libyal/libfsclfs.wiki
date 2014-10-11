@@ -1,6 +1,6 @@
 Library and tools to access the Common Log File System (CLFS).
 
-Note that this project currently only focuses on the analysis of the format.
+**Note that this project currently only focuses on the analysis of the format.**
 
 Project information:
 * Status: experimental
