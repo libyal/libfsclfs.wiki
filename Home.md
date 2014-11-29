@@ -1,6 +1,6 @@
 Library and tools to access the Common Log File System (CLFS).
 
-**Note that this project currently only focuses on the analysis of the format.**
+Note that this project currently only focuses on the analysis of the format.
 
 Project information:
 * Status: experimental
@@ -11,5 +11,6 @@ Planned:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfsclfs/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSM1QwSmdTYjB0b0E/)
+* [Downloads](https://github.com/libyal/libfsclfs/releases)
+* [Documentation](https://googledrive.com/host/0B3fBvzttpiiSM1QwSmdTYjB0b0E/)
 
